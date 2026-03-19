@@ -12,7 +12,7 @@ A Python library that gives any local LLM free access to web search — like Per
 |------|-------------|
 | **[Home](Home)** | You are here — project overview and navigation |
 | **[Architecture Deep-Dive](Architecture-Deep-Dive)** | Detailed walkthrough of every pipeline stage: search, filtering, extraction, reranking, and prompt assembly |
-| **[How Perplexity Search Works](How-Perplexity-Search-Works)** | Research article analyzing Perplexity's search architecture and how this project compares |
+| **[How Perplexity Actually Searches the Internet](How-Perplexity-Actually-Searches-the-Internet)** | Research article analyzing Perplexity's search architecture and how this project compares |
 
 ---
 
