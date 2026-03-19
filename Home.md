@@ -6,7 +6,7 @@ A Python library that gives any local LLM free access to web search — like Per
 
 ---
 
-## 📖 Wiki Pages
+## Wiki Pages
 
 | Page | Description |
 |------|-------------|
@@ -16,7 +16,7 @@ A Python library that gives any local LLM free access to web search — like Per
 
 ---
 
-## 🚀 Quick Start
+## Quick Start
 
 ```python
 from production_rag_pipeline import build_llm_prompt
@@ -34,22 +34,22 @@ production-rag-pipeline "новости ИИ" --mode read --lang ru
 
 ---
 
-## 📦 Installation
+## Installation
 
 ```bash
 git clone https://github.com/KazKozDev/production_rag_pipeline.git
 cd production_rag_pipeline
-pip install .          # base
-pip install .[full]    # all optional dependencies
+pip install . # base
+pip install .[full] # all optional dependencies
 ```
 
 ---
 
-## 🔗 Links
+## Links
 
-- 📂 [GitHub Repository](https://github.com/KazKozDev/production_rag_pipeline)
-- 📋 [README](https://github.com/KazKozDev/production_rag_pipeline#readme)
-- 🐛 [Issues](https://github.com/KazKozDev/production_rag_pipeline/issues)
-- 🏷️ [Releases](https://github.com/KazKozDev/production_rag_pipeline/releases)
-- 📄 [MIT License](https://github.com/KazKozDev/production_rag_pipeline/blob/main/LICENSE)
-- 👤 [Artem KK on LinkedIn](https://www.linkedin.com/in/kazkozdev/)
+- [GitHub Repository](https://github.com/KazKozDev/production_rag_pipeline)
+- [README](https://github.com/KazKozDev/production_rag_pipeline#readme)
+- [Issues](https://github.com/KazKozDev/production_rag_pipeline/issues)
+- [Releases](https://github.com/KazKozDev/production_rag_pipeline/releases)
+- [MIT License](https://github.com/KazKozDev/production_rag_pipeline/blob/main/LICENSE)
+- [Artem KK on LinkedIn](https://www.linkedin.com/in/kazkozdev/)
