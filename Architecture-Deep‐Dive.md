@@ -2,7 +2,7 @@
 
 This page walks through every stage of the Production RAG Pipeline — from the initial user query to the final LLM-ready prompt with inline citations.
 
-> **Navigation:** [Home](Home) · Architecture Deep-Dive · [How Perplexity Search Works](How-Perplexity-Search-Works)
+> **Navigation:** [Home](Home) · Architecture Deep-Dive · [How Perplexity Actually Searches the Internet](How-Perplexity-Actually-Searches-the-Internet)
 
 ---
 
@@ -236,4 +236,4 @@ production-rag-pipeline "latest AI news" --config config.example.yaml
 
 ---
 
-*← Back to [Home](Home) · Next: [How Perplexity Search Works](How-Perplexity-Search-Works) →*
+*← Back to [Home](Home) · Next: [How Perplexity Actually Searches the Internet](How-Perplexity-Actually-Searches-the-Internet) →*
