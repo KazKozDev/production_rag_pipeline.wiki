@@ -170,15 +170,3 @@ In Part 2, we'll take everything we've learned here and build a local equivalent
 12. Columbia University Tow Center for Digital Journalism. *AI Search Citation Accuracy Study: 1,600 queries × 8 platforms.* March 2025.
 13. Cloudflare Research. *Perplexity is using stealth undeclared crawlers to evade no-crawl directives.* August 2025.
 14. TechCrunch / Reuters. *Perplexity accused of scraping sites that blocked AI crawlers; Reddit, Dow Jones, NYT filings.* 2024–2025.
-
----
-
-**You are reading:** Part 1: How Perplexity Actually Searches the Internet
-*Architecture, RAG pipeline, crawlers, model ensemble, citation accuracy, controversies*
-
-**Up Next:** Part 2: Building a Local Perplexity — Search MCP Server for Local LLMs
-*BM25 + semantic hybrid retrieval, sub-document indexing, citation binding, MCP protocol — all local, all yours*
-
----
-
-*← Back to [Architecture Deep-Dive](Architecture-Deep-Dive) · [Home](Home)*
