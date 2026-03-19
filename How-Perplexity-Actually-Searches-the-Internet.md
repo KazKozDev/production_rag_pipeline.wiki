@@ -1,4 +1,3 @@
-> **Navigation:** [Home](Home) · [Architecture Deep-Dive](Architecture-Deep-Dive) · How Perplexity Actually Searches the Internet
 
 It's not Google. It's not ChatGPT. It's a five-stage retrieval machine that reads the web on your behalf — and the engineering behind it is genuinely fascinating.
 
