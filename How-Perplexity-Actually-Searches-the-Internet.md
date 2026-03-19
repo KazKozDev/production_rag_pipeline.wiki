@@ -2,7 +2,7 @@
 
 It's not Google. It's not ChatGPT. It's a five-stage retrieval machine that reads the web on your behalf — and the engineering behind it is genuinely fascinating.
 
-Deep Dive Series — March 2026 · 12 min read
+March 2026 · 12 min read
 
 ---
 
