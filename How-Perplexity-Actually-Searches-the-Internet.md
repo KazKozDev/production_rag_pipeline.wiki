@@ -1,5 +1,3 @@
-# How Perplexity Actually Searches the Internet
-
 > **Navigation:** [Home](Home) · [Architecture Deep-Dive](Architecture-Deep-Dive) · How Perplexity Search Works
 
 > Part 1 of 2 — Perplexity AI Deep Dive
