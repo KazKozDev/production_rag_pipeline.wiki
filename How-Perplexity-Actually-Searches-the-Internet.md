@@ -1,11 +1,8 @@
 > **Navigation:** [Home](Home) · [Architecture Deep-Dive](Architecture-Deep-Dive) · How Perplexity Search Works
 
-> Part 1 of 2 — Perplexity AI Deep Dive
-
 It's not Google. It's not ChatGPT. It's a five-stage retrieval machine that reads the web on your behalf — and the engineering behind it is genuinely fascinating.
 
 Deep Dive Series — March 2026 · 12 min read
-Part 1 / 2 · AI Infrastructure
 
 ---
 
